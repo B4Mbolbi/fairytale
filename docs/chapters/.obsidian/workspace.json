@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ark-1/chapter1.4.md",
+                "file": "ark-2/chapter-2-5.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "chapter1.4"
+              "title": "chapter-2-5"
             }
           }
         ]
@@ -190,11 +190,14 @@
   },
   "active": "06a2b5a04453c35f",
   "lastOpenFiles": [
+    "ark-2/chapter-2-4.md",
+    "ark-2/chapter-2-3.md",
+    "ark-2/chapter-2-2.md",
+    "ark-4/chapter-4-2.md",
+    "ark-1/chapter1.4.md",
     "ark-1/chapter1.3.md",
     "ark-1/chapter1.2.md",
-    "ark-1/chapter1.4.md",
     "ark-1/chapter1.1.md",
-    "ark-4/chapter-4-2.md",
     "ark-4/chapter-4-1.md",
     "ark-4/chapters-4-1.md",
     "ark-1/сhapter1.2.md",
@@ -213,9 +216,6 @@
     "ark-3/chapter-3-3.md",
     "ark-3/chapter-3-2.md",
     "ark-3/chapter-3-1.md",
-    "ark-2/chapter-2-5.md",
-    "ark-2/chapter-2-4.md",
-    "ark-2/chapter-2-3.md",
     "ark-4",
     "ark-3",
     "ark-2",

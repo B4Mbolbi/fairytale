@@ -56,7 +56,8 @@ export default defineConfig({
       }
     ],
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/b4mbolbi' }
+      { icon: 'github', link: 'https://github.com/b4mbolbi' },
+      { icon: 'telegram', link: 'https://telegram.me/b4mbolbi' }
     ],
     outline: {
       level: [2, 3], // Показывать подзаголовки справа (On this page)
