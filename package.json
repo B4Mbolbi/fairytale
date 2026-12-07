@@ -1,0 +1,25 @@
+{
+  "name": "fairytale",
+  "version": "1.0.0",
+  "description": "Сайт с историей о разработчике, Атлантиде и новогодних подарках.",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "keywords": [
+    "сказка",
+    "vite",
+    "vitepress"
+  ],
+  "author": "b4mbolbi",
+  "license": "ISC",
+  "dependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
+
+
+
+
