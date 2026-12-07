@@ -7,6 +7,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Главная', link: '/' },
+      { text: 'Персонажи', link: '/characters' }, // <-- Добавь эту строку
       { text: 'Начать читать', link: '/chapters/ark-1/chapter1.1' } // Ведем сразу на первую главу первой арки
     ],
     sidebar: [
