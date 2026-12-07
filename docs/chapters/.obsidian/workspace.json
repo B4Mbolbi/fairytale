@@ -8,115 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a94ef67cb2877dcf",
+            "id": "06a2b5a04453c35f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "chapter-1.md",
+                "file": "ark-1/chapter1.4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "chapter-1"
-            }
-          },
-          {
-            "id": "ebcb67f0b17dc61d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "chapter-2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "chapter-2"
-            }
-          },
-          {
-            "id": "10133dc3c21ea924",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "chapter-3.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "chapter-3"
-            }
-          },
-          {
-            "id": "f436bdf6ec633367",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "chapter-4.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "chapter-4"
-            }
-          },
-          {
-            "id": "734d66a2a18ee951",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "chapter-5.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "chapter-5"
-            }
-          },
-          {
-            "id": "a490d8c9357c593c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "chapter-6.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "chapter-6"
-            }
-          },
-          {
-            "id": "a5ef61a87bc8f9c2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "chapter-7.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "chapter-7"
-            }
-          },
-          {
-            "id": "1c6a10f5ac952aeb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "chapter-3.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "chapter-3"
+              "title": "chapter1.4"
             }
           }
         ]
@@ -197,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "chapter-1.md",
+                "file": "ark-3/chapter-3.1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -216,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "chapter-1.md",
+                "file": "ark-3/chapter-3.1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -259,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "chapter-1.md",
+                "file": "ark-3/chapter-3.1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -286,15 +188,37 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "a94ef67cb2877dcf",
+  "active": "06a2b5a04453c35f",
   "lastOpenFiles": [
-    "chapter-2.md",
-    "chapter-1.md",
-    "chapter-3.md",
+    "ark-1/chapter1.3.md",
+    "ark-1/chapter1.2.md",
+    "ark-1/chapter1.4.md",
+    "ark-1/chapter1.1.md",
+    "ark-4/chapter-4-2.md",
+    "ark-4/chapter-4-1.md",
+    "ark-4/chapters-4-1.md",
+    "ark-1/сhapter1.2.md",
     "chapter-8.md",
     "chapter-7.md",
     "chapter-6.md",
     "chapter-5.md",
-    "chapter-4.md"
+    "chapter-4.md",
+    "chapter-3.md",
+    "chapter-2.md",
+    "chapter-1.md",
+    "ark-3/chapter-3-7.md",
+    "ark-3/chapter-3-6.md",
+    "ark-3/chapter-3-5.md",
+    "ark-3/chapter-3-4.md",
+    "ark-3/chapter-3-3.md",
+    "ark-3/chapter-3-2.md",
+    "ark-3/chapter-3-1.md",
+    "ark-2/chapter-2-5.md",
+    "ark-2/chapter-2-4.md",
+    "ark-2/chapter-2-3.md",
+    "ark-4",
+    "ark-3",
+    "ark-2",
+    "ark-1"
   ]
 }

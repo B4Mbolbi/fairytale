@@ -8,5 +8,5 @@ hero:
   actions:
     - theme: brand
       text: Читать первую главу
-      link: /chapters/chapter-1
+      link: /chapters/ark-1/chapter1.1
 ---
