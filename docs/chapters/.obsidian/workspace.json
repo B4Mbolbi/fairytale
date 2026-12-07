@@ -119,8 +119,7 @@
               "title": "chapter-3"
             }
           }
-        ],
-        "currentTab": 7
+        ]
       }
     ],
     "direction": "vertical"
@@ -198,7 +197,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "chapter-3.md",
+                "file": "chapter-1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -217,7 +216,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "chapter-3.md",
+                "file": "chapter-1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -260,7 +259,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "chapter-3.md",
+                "file": "chapter-1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -287,15 +286,15 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "1c6a10f5ac952aeb",
+  "active": "a94ef67cb2877dcf",
   "lastOpenFiles": [
+    "chapter-2.md",
+    "chapter-1.md",
+    "chapter-3.md",
     "chapter-8.md",
     "chapter-7.md",
     "chapter-6.md",
     "chapter-5.md",
-    "chapter-4.md",
-    "chapter-3.md",
-    "chapter-2.md",
-    "chapter-1.md"
+    "chapter-4.md"
   ]
 }
