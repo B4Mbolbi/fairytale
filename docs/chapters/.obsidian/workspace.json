@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ark-2/chapter-2-5.md",
+                "file": "ark-1/chapter1.1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "chapter-2-5"
+              "title": "chapter1.1"
             }
           },
           {
@@ -219,8 +219,8 @@
   },
   "active": "0f3c8f30086d06ec",
   "lastOpenFiles": [
-    "идеи для толбара.md",
     "ark-2/chapter-2-5.md",
+    "идеи для толбара.md",
     "ark-3/chapter-3-2.md",
     "заметки.md",
     "ark-3/chapter-3-1.md",

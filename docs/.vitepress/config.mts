@@ -9,7 +9,8 @@ export default defineConfig({
       { text: 'Главная', link: '/' },
       { text: 'Персонажи', link: '/characters' }, // <-- Добавь эту строку
       { text: 'Начать читать', link: '/chapters/ark-1/chapter1.1' },
-      { text: 'За кулисами', link: '/dockdev/behind-the-scenes' }  // Ведем сразу на первую главу первой арки
+      { text: 'За кулисами', link: '/dockdev/behind-the-scenes' },
+      { text: 'Пасхалочки', link: '/dockdev/easter-eggs' }, // Ведем сразу на первую главу первой арки
     ],
     sidebar: [
       {
