@@ -7,10 +7,11 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Главная', link: '/' },
-      { text: 'Персонажи', link: '/characters' }, // <-- Добавь эту строку
+
       { text: 'Начать читать', link: '/chapters/ark-1/chapter1.1' },
       { text: 'За кулисами', link: '/dockdev/behind-the-scenes' },
-      { text: 'Таймлайн', link: '/dockdev/timeline' },
+      { text: 'Персонажи', link: '/characters' }, // <-- Добавь эту строку
+      // { text: 'Таймлайн', link: '/dockdev/timeline' },
       { text: 'Словарь IT', link: '/dockdev/glossaryit' },
       { text: 'Словарь Татьяны', link: '/dockdev/glossaryta' },
        
