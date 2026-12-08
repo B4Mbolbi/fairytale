@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: Читать первую главу
-      link: /chapters/ark-1/chapter-1-1
+      link: /chapters/ark-1/chapter1.1
 ---
 
 ## О чем эта книга?
