@@ -10,7 +10,7 @@ export default defineConfig({
 
       { text: 'Начать читать', link: '/chapters/ark-1/chapter1.1' },
       { text: 'За кулисами', link: '/dockdev/behind-the-scenes' },
-      { text: 'Персонажи', link: '/characters' }, // <-- Добавь эту строку
+      { text: 'Персонажи', link: '/dockdev/characters' }, // <-- Добавь эту строку
       // { text: 'Таймлайн', link: '/dockdev/timeline' },
       { text: 'Словарь IT', link: '/dockdev/glossaryit' },
       { text: 'Словарь Татьяны', link: '/dockdev/glossaryta' },
