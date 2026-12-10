@@ -5,10 +5,12 @@
       <div v-if="showModal" class="modal-overlay" @click.self="showModal = false">
         <div class="modal-content">
           <div class="modal-header">
-            <h3>Пасхалка</h3>
+            <h3>{{emoji}} Пасхалка</h3>
             <button class="close-btn" @click="showModal = false">×</button>
           </div>
           <div class="modal-body">
+            <!-- Если есть картинка, показываем её -->
+            <img v-if="image" :src="image" alt="Пасхалка" class="egg-image" />
             <p v-html="renderedText" />
           </div>
         </div>
@@ -23,6 +25,7 @@ import { ref, computed } from 'vue'
 const props = defineProps({
     text: { type: String, required: true },
     emoji: { type: String, default: '🥚' },
+    image: { type: String, default: '' } // <-- Новый пропс для картинки
 })
 
 const showModal = ref(false)
@@ -35,6 +38,14 @@ const renderedText = computed(() =>
 </script>
 
 <style scoped>
+.egg-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  border: 1px solid var(--vp-c-divider);
+}
 .easter-egg-wrapper {
   cursor: pointer;
   display: inline-block;

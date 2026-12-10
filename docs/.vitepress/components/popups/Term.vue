@@ -19,7 +19,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { getTerm } from '../data/glossary.js' // Твой файл словаря
+import { getTerm } from '../../data/glossary.js' // Твой файл словаря
 
 const props = defineProps({
   label: { type: String, default: '' }, // Текст, который видно в книге

@@ -13,6 +13,25 @@ hero:
 
 ## 🚀 Последние обновления
 
+
+<NewsCard 
+  version="v3.0-beta" 
+  date="11.12.2026" 
+  title="Релиз: Две головы" 
+  description="Первые две главы 4-ой арки. Концентрация вайба зашкаливает. Читайте осторожно!"
+  link="/fairytale/pages/dev-log/changelog#две-головы"
+  icon="🔥"
+/>
+
+<NewsCard 
+  version="v2.5-alpha" 
+  date="11.12.2026" 
+  title="Визуальные пасхалки: Мемы и Реальность" 
+  description="Добавлена поддержка картинок в пасхалки. Теперь внутренние состояния Сережи можно увидеть, а не только прочитать."
+  link="/fairytale/pages/dev-log/changelog#визуальные-пасхалки-мемы-и-реальность"
+  icon="🖼️"
+/>
+
 <NewsCard 
   version="v2.4-alpha" 
   date="11.12.2026" 

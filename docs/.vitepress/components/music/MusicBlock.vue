@@ -65,7 +65,9 @@ const playTrack = async () => {
 
     const gainNode = ctx.createGain()
     gainNode.gain.setValueAtTime(0, ctx.currentTime)
-    gainNode.gain.linearRampToValueAtTime(0.4, ctx.currentTime + 1.5) // Плавный вход
+    // Берем громкость из глобального состояния (если есть) или ставим 0.4
+    const targetVolume = window.globalVolume !== undefined ? window.globalVolume : 0.4;
+    gainNode.gain.linearRampToValueAtTime(targetVolume, ctx.currentTime + 1.5)
 
     source.connect(gainNode)
     gainNode.connect(ctx.destination)

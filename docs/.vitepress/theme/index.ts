@@ -11,6 +11,13 @@ import StoryPlayer from '../components/music/StoryPlayer.vue'
 import MusicBlock from '../components/music/MusicBlock.vue'
 import MusicPlayer from '../components/music/MusicPlayer.vue'
 import TrackINfo from '../components/music/TrackInfo.vue'
+import Code from '../components/popups/Code.vue'
+import Easter from '../components/popups/Easter.vue'
+import Term from '../components/popups/Term.vue'
+
+
+
+
 
 export default {
   extends: DefaultTheme,
@@ -21,6 +28,7 @@ export default {
     })
   },
   enhanceApp({ app }: { app: App }) {
+
     // Регистрируем компоненты для использования в Markdown
     app.component('EasterEgg', EasterEgg)
     app.component('TimelineBadge', TimelineBadge)
@@ -32,5 +40,8 @@ export default {
     // так как он уже вызывается в Layout, но можно оставить для порядка
     app.component('MusicPlayer', MusicPlayer)
     app.component('TrackInfo', TrackINfo)
+    app.component('Code', Code)
+    app.component('Easter', Easter)
+    app.component('Term', Term)
   }
 }

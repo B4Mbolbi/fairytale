@@ -1,6 +1,9 @@
 import { defineConfig } from 'vitepress'
+import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
+
 
 export default defineConfig({
+
   title: "Сказка о разработчике и русалке",
   description: "История для Татьяны",
   base: '/fairytale/', 
@@ -61,9 +64,9 @@ export default defineConfig({
         text: 'Арка 4. Исследование краев Татьяны',
         collapsed: true,
         items: [
-          { text: 'Глава 4.1. "Что то про кеш"', link: '/story/ark4/1' },
-          { text: 'Глава 4.2. "Тут будет тепло"', link: 'path_none' },
-          { text: 'Глава 4.3. "Горяченького захотелось"', link: 'path_none' },
+          { text: 'Глава 4.1. Кэш очищен', link: '/story/ark4/1' },
+          { text: '# Глава 4.2. Фирменный омлет и рыба с Камчатки', link: '/story/ark4/2' },
+          { text: 'Глава 4.3. "Тут будет что то"', link: 'path_none' },
           { text: 'Глава 4.4. "Тут будут песни"', link: 'path_none' },
           { text: 'Глава 4.5. "Будет что то про сбои"', link: 'path_none' },
           { text: 'Глава 4.6. "Тут персонажи перезагрузятся"', link: 'path_none' },
@@ -92,5 +95,6 @@ export default defineConfig({
     darkModeSwitchLabel: 'Тема',
     sidebarMenuLabel: 'Меню',
     returnToTopLabel: 'Наверх'
-  }
+  },
+
 })
