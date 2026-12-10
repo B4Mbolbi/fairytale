@@ -61,19 +61,19 @@ export default defineConfig({
         text: 'Арка 4. Исследование краев Татьяны',
         collapsed: true,
         items: [
-          { text: 'Глава 4.1. "Что то про кеш"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.2. "Тут будет тепло"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.3. "Горяченького захотелось"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.4. "Тут будут песни"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.5. "Будет что то про сбои"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.6. "Тут персонажи перезагрузятся"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.7. "тут релакс"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.8. "Тут будет что то"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.9. "Тут будет что то"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.10. "Тут он старается"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.11. "Тут вообще бум"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.12. "И тут будет что то"', link: '/story/ark4/path_none' },
-          { text: 'Глава 4.13. "Конец чего то и начало"', link: '/story/ark4/path_none' }
+          { text: 'Глава 4.1. "Что то про кеш"', link: 'path_none' },
+          { text: 'Глава 4.2. "Тут будет тепло"', link: 'path_none' },
+          { text: 'Глава 4.3. "Горяченького захотелось"', link: 'path_none' },
+          { text: 'Глава 4.4. "Тут будут песни"', link: 'path_none' },
+          { text: 'Глава 4.5. "Будет что то про сбои"', link: 'path_none' },
+          { text: 'Глава 4.6. "Тут персонажи перезагрузятся"', link: 'path_none' },
+          { text: 'Глава 4.7. "тут релакс"', link: 'path_none' },
+          { text: 'Глава 4.8. "Тут будет что то"', link: 'path_none' },
+          { text: 'Глава 4.9. "Тут будет что то"', link: 'path_none' },
+          { text: 'Глава 4.10. "Тут он старается"', link: 'path_none' },
+          { text: 'Глава 4.11. "Тут вообще бум"', link: 'path_none' },
+          { text: 'Глава 4.12. "И тут будет что то"', link: 'path_none' },
+          { text: 'Глава 4.13. "Конец чего то и начало"', link: 'path_none' }
         ]
       }
     ],
