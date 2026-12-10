@@ -1,16 +1,36 @@
 import DefaultTheme from 'vitepress/theme'
+import type { App } from 'vue'
+import { h } from 'vue' // <-- Важно для рендера Layout
+
+// Импорты компонентов
 import EasterEgg from '../components/EasterEgg.vue'
-import type { App } from 'vue' // <-- Добавили импорт типа
-import NewsCard from '../components/NewsCard.vue' // <-- Импорт
+import NewsCard from '../components/NewsCard.vue'
 import TimelineBadge from '../components/TimelineBadge.vue'
 import DevTag from '../components/DevTag.vue'
+import StoryPlayer from '../components/music/StoryPlayer.vue'
+import MusicBlock from '../components/music/MusicBlock.vue'
+import MusicPlayer from '../components/music/MusicPlayer.vue'
+import TrackINfo from '../components/music/TrackInfo.vue'
 
 export default {
   extends: DefaultTheme,
-  enhanceApp({ app }: { app: App }) { // <-- Указали, что app имеет тип App
+  // Вот здесь мы подключаем глобальную кнопку музыки
+  Layout() {
+    return h(DefaultTheme.Layout, null, {
+      'layout-bottom': () => h(MusicPlayer)
+    })
+  },
+  enhanceApp({ app }: { app: App }) {
+    // Регистрируем компоненты для использования в Markdown
     app.component('EasterEgg', EasterEgg)
     app.component('TimelineBadge', TimelineBadge)
-    app.component('NewsCard', NewsCard) // <-- Регистрация
+    app.component('NewsCard', NewsCard)
     app.component('DevTag', DevTag)
+    app.component('StoryPlayer', StoryPlayer)
+    app.component('MusicBlock', MusicBlock)
+    // MusicPlayer регистрировать через app.component не обязательно, 
+    // так как он уже вызывается в Layout, но можно оставить для порядка
+    app.component('MusicPlayer', MusicPlayer)
+    app.component('TrackInfo', TrackINfo)
   }
 }

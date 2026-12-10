@@ -61,7 +61,7 @@ export default defineConfig({
         text: 'Арка 4. Исследование краев Татьяны',
         collapsed: true,
         items: [
-          { text: 'Глава 4.1. "Что то про кеш"', link: 'path_none' },
+          { text: 'Глава 4.1. "Что то про кеш"', link: '/story/ark4/1' },
           { text: 'Глава 4.2. "Тут будет тепло"', link: 'path_none' },
           { text: 'Глава 4.3. "Горяченького захотелось"', link: 'path_none' },
           { text: 'Глава 4.4. "Тут будут песни"', link: 'path_none' },
