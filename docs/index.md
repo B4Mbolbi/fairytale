@@ -14,6 +14,15 @@ hero:
 ## 🚀 Последние обновления
 
 <NewsCard 
+  version="v2.3-alpha" 
+  date="11.12.2026" 
+  title="Рефакторинг попапов" 
+  description="Разделение компонентов на Easter (пасхалки), Term (термины) и Code (код) для чистоты архитектуры."
+  link="/fairytale/pages/dev-log/changelog#рефакторинг-попапов-popups"
+  icon="🧩"
+/>
+
+<NewsCard 
   version="v2.2-alpha" 
   date="11.12.2026" 
   title="Система DevTag (Теги разработки)" 
