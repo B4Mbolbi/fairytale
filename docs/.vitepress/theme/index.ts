@@ -1,9 +1,9 @@
 import DefaultTheme from 'vitepress/theme'
-import EasterEgg from './EasterEgg.vue'
+import EasterEgg from '../components/EasterEgg.vue'
 import type { App } from 'vue' // <-- Добавили импорт типа
-import NewsCard from './NewsCard.vue' // <-- Импорт
-import TimelineBadge from './TimelineBadge.vue'
-import DevTag from './DevTag.vue'
+import NewsCard from '../components/NewsCard.vue' // <-- Импорт
+import TimelineBadge from '../components/TimelineBadge.vue'
+import DevTag from '../components/DevTag.vue'
 
 export default {
   extends: DefaultTheme,
