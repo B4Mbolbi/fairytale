@@ -11,6 +11,45 @@ hero:
       link: /chapters/ark-1/chapter1.1
 ---
 
+## 🚀 Последние обновления
+
+<NewsCard 
+  version="v2.2-alpha" 
+  date="11.12.2026" 
+  title="Система DevTag (Теги разработки)" 
+  description="Внедрены короткие теги для отслеживания версий прямо в тексте глав. Клик по тегу ведет к нужному обновлению."
+  link="/fairytale/pages/dev-log/changelog#система-devtag-теги-разработки"
+  icon="🏷️"
+/>
+
+<NewsCard 
+  version="v2.1-alpha" 
+  date="11.12.2026" 
+  title="Компонент NewsCard" 
+  description="Внедрена система динамических карточек для главной страницы. Теперь новости выглядят как настоящая лента обновлений."
+  link="/fairytale/pages/dev-log/changelog#компонент-newscard"
+  icon="📰"
+/>
+
+<NewsCard 
+  version="v2.0-alpha" 
+  date="11.12.2026" 
+  title="Обновление архитектуры проекта" 
+  description="Масштабный рефакторинг файловой системы. Переход на модульную структуру."
+  link="/fairytale/pages/dev-log/changelog#архитектура-проекта"
+  icon="🏗️"
+/>
+
+<NewsCard 
+  version="v1.0" 
+  date="10.12.2026" 
+  title="Добавлен Журнал обновлений" 
+  description="Теперь все изменения проекта (фичи, арки, главы) будут фиксироваться в этом журнале."
+  link="/fairytale/pages/dev-log/changelog"
+  icon="📝"
+/>
+
+
 ## О чем эта книга?
 
 > *«Если долго смотреть на код, код начнет смотреть на тебя. А если долго смотреть на карту, можно найти русалку»*.

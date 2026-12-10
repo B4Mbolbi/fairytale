@@ -14,6 +14,7 @@ export default defineConfig({
       // { text: 'Таймлайн', link: '/dockdev/timeline' },
       { text: 'Словарь IT', link: '/dockdev/glossaryit' },
       { text: 'Словарь Татьяны', link: '/dockdev/glossaryta' },
+      { text: 'Журнал Обновлений', link: '/pages/dev-log/changelog' },
        
     ],
     sidebar: [
