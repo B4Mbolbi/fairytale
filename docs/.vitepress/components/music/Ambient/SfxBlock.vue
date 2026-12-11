@@ -45,10 +45,14 @@ function refresh() {
   }
 }
 
-window.addEventListener('scroll', () => {
-  if (bus.armed.value) refresh()
-  for (const b of registered) b.tickManual?.()
-}, { passive: true })
+// Скролл слушаем только в браузере: при сборке VitePress пререндерит
+// страницы в Node, где window не существует
+if (typeof window !== 'undefined') {
+  window.addEventListener('scroll', () => {
+    if (bus.armed.value) refresh()
+    for (const b of registered) b.tickManual?.()
+  }, { passive: true })
+}
 
 function register(api) {
   registered.add(api)
