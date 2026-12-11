@@ -14,77 +14,7 @@ hero:
 ## 🚀 Последние обновления
 
 
-<NewsCard 
-  version="v3.0-beta" 
-  date="11.12.2026" 
-  title="Релиз: Две головы" 
-  description="Первые две главы 4-ой арки. Концентрация вайба зашкаливает. Читайте осторожно!"
-  link="/fairytale/pages/dev-log/changelog#две-головы"
-  icon="🔥"
-/>
-
-<NewsCard 
-  version="v2.5-alpha" 
-  date="11.12.2026" 
-  title="Визуальные пасхалки: Мемы и Реальность" 
-  description="Добавлена поддержка картинок в пасхалки. Теперь внутренние состояния Сережи можно увидеть, а не только прочитать."
-  link="/fairytale/pages/dev-log/changelog#визуальные-пасхалки-мемы-и-реальность"
-  icon="🖼️"
-/>
-
-<NewsCard 
-  version="v2.4-alpha" 
-  date="11.12.2026" 
-  title="Умная система аудиосопровождения" 
-  description="Плавные переходы между треками, защита от автовоспроизведения и остановка музыки при переходе на новую страницу."
-  link="/fairytale/pages/dev-log/changelog#умная-система-аудиосопровождения"
-  icon="🎧"
-/>
-
-<NewsCard 
-  version="v2.3-alpha" 
-  date="11.12.2026" 
-  title="Рефакторинг попапов" 
-  description="Разделение компонентов на Easter (пасхалки), Term (термины) и Code (код) для чистоты архитектуры."
-  link="/fairytale/pages/dev-log/changelog#рефакторинг-попапов-popups"
-  icon="🧩"
-/>
-
-<NewsCard 
-  version="v2.2-alpha" 
-  date="11.12.2026" 
-  title="Система DevTag (Теги разработки)" 
-  description="Внедрены короткие теги для отслеживания версий прямо в тексте глав. Клик по тегу ведет к нужному обновлению."
-  link="/fairytale/pages/dev-log/changelog#система-devtag-теги-разработки"
-  icon="🏷️"
-/>
-
-<NewsCard 
-  version="v2.1-alpha" 
-  date="11.12.2026" 
-  title="Компонент NewsCard" 
-  description="Внедрена система динамических карточек для главной страницы. Теперь новости выглядят как настоящая лента обновлений."
-  link="/fairytale/pages/dev-log/changelog#компонент-newscard"
-  icon="📰"
-/>
-
-<NewsCard 
-  version="v2.0-alpha" 
-  date="11.12.2026" 
-  title="Обновление архитектуры проекта" 
-  description="Масштабный рефакторинг файловой системы. Переход на модульную структуру."
-  link="/fairytale/pages/dev-log/changelog#архитектура-проекта"
-  icon="🏗️"
-/>
-
-<NewsCard 
-  version="v1.0" 
-  date="10.12.2026" 
-  title="Добавлен Журнал обновлений" 
-  description="Теперь все изменения проекта (фичи, арки, главы) будут фиксироваться в этом журнале."
-  link="/fairytale/pages/dev-log/changelog"
-  icon="📝"
-/>
+<DevBlock/>
 
 
 ## О чем эта книга?

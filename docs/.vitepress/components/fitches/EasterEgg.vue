@@ -32,7 +32,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { getTerm } from '../data/glossary.js' // Убедись, что путь правильный!
+import { getTerm } from '../../data/glossary.js' // Убедись, что путь правильный!
 
 const props = defineProps({
   emoji: { type: String, default: '' },

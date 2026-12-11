@@ -2,14 +2,19 @@
   <div class="timeline-badge">
     <div class="badge-icon">🕒</div>
     <div class="badge-content">
-      <div class="badge-row">
-        <span class="badge-label">Время:</span>
-        <span class="badge-value">{{ time }}</span>
+      <div v-if="status && status.trim() !== 'None'" class="badge-row">
+        <span class="badge-label">Статус : </span>
+        <span class="badge-value">{{ status }}</span>
       </div>
       <div class="badge-row">
         <span class="badge-label">День:</span>
         <span class="badge-value">{{ day }}</span>
       </div>
+      <div class="badge-row">
+        <span class="badge-label">Время:</span>
+        <span class="badge-value">{{ time }}</span>
+      </div>
+
       <div class="badge-row">
         <span class="badge-label">Локация:</span>
         <span class="badge-value">{{ location }}</span>
@@ -31,6 +36,10 @@ defineProps({
   location: {
     type: String,
     default: 'Неизвестно'
+  },
+  status: {
+    type: String,
+    default: "None"
   }
 })
 </script>

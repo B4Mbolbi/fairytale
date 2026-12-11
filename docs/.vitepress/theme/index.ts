@@ -1,47 +1,45 @@
 import DefaultTheme from 'vitepress/theme'
 import type { App } from 'vue'
-import { h } from 'vue' // <-- Важно для рендера Layout
+import { h } from 'vue'
 
 // Импорты компонентов
-import EasterEgg from '../components/EasterEgg.vue'
-import NewsCard from '../components/NewsCard.vue'
-import TimelineBadge from '../components/TimelineBadge.vue'
-import DevTag from '../components/DevTag.vue'
-import StoryPlayer from '../components/music/StoryPlayer.vue'
-import MusicBlock from '../components/music/MusicBlock.vue'
-import MusicPlayer from '../components/music/MusicPlayer.vue'
-import TrackINfo from '../components/music/TrackInfo.vue'
+
+// Компоненты отображения информаци от разработчика
+import DevBlock from '../components/fitches/devlog/DevBlock.vue'
+import DevTag from '../components/fitches/devlog/DevTag.vue'
+import TimeLine from '../components/fitches/devlog/TimeLine.vue'
+import LogEntry from '../components/fitches/devlog/LogEntry.vue'
+
+//Фичи для текста
+import EasterEgg from '../components/fitches/EasterEgg.vue'
 import Code from '../components/popups/Code.vue'
 import Easter from '../components/popups/Easter.vue'
 import Term from '../components/popups/Term.vue'
+import GlossaryList from '../components/glossary/GlossaryList.vue'
 
 
-
+import AmbientBlock from '../components/music/Ambient/AmbientBlock.vue'
+import SfxBlock from '../components/music/Ambient/SfxBlock.vue'
 
 
 export default {
   extends: DefaultTheme,
-  // Вот здесь мы подключаем глобальную кнопку музыки
-  Layout() {
-    return h(DefaultTheme.Layout, null, {
-      'layout-bottom': () => h(MusicPlayer)
-    })
-  },
   enhanceApp({ app }: { app: App }) {
 
     // Регистрируем компоненты для использования в Markdown
-    app.component('EasterEgg', EasterEgg)
-    app.component('TimelineBadge', TimelineBadge)
-    app.component('NewsCard', NewsCard)
+    
+    app.component('DevBlock', DevBlock)
     app.component('DevTag', DevTag)
-    app.component('StoryPlayer', StoryPlayer)
-    app.component('MusicBlock', MusicBlock)
-    // MusicPlayer регистрировать через app.component не обязательно, 
-    // так как он уже вызывается в Layout, но можно оставить для порядка
-    app.component('MusicPlayer', MusicPlayer)
-    app.component('TrackInfo', TrackINfo)
+    app.component('TimeLine',  TimeLine)
+    app.component("LogEntry",LogEntry)
+
+    app.component('EasterEgg', EasterEgg)
     app.component('Code', Code)
     app.component('Easter', Easter)
     app.component('Term', Term)
+    app.component('GlossaryList', GlossaryList)
+    
+    app.component('AmbientBlock', AmbientBlock)
+    app.component('SfxBlock', SfxBlock)
   }
 }
