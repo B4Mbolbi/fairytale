@@ -4,7 +4,7 @@ import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
 
 export default defineConfig({
 
-  title: "Сказка о разработчике и русалке",
+  title: "История Атлантиды",
   description: "История для Татьяны",
   base: '/fairytale/', 
   themeConfig: {
