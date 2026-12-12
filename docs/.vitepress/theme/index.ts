@@ -17,10 +17,13 @@ import Easter from '../components/popups/Easter.vue'
 import Term from '../components/popups/Term.vue'
 import GlossaryList from '../components/glossary/GlossaryList.vue'
 
+import SoundMarker from '../components/markers/TextCue.vue'
 
-import AmbientBlock from '../components/music/Ambient/AmbientBlock.vue'
-import SfxBlock from '../components/music/Ambient/SfxBlock.vue'
-
+// Аудио
+import AmbientBlock from '../components/music/AmbientNew/AmbientBlock.vue'
+import SfxBlock from '../components/music/AmbientNew/SfxBlock.vue'
+import MusicCue from '../components/music/AmbientNew/MusicCue.vue'
+import VolumeCue from '../components/music/AmbientNew/VolumeCue.vue'
 
 export default {
   extends: DefaultTheme,
@@ -41,5 +44,8 @@ export default {
     
     app.component('AmbientBlock', AmbientBlock)
     app.component('SfxBlock', SfxBlock)
-  }
+    app.component('MusicCue', MusicCue)
+    app.component('VolumeCue', VolumeCue)
+    app.component('SoundMarker', SoundMarker)
+  },
 }

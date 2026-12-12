@@ -64,9 +64,9 @@ export default defineConfig({
         text: 'Арка 4. Исследование краев Татьяны',
         collapsed: true,
         items: [
-          { text: 'Глава 4.1. Кэш очищен', link: '/story/ark4/1' },
-          { text: '# Глава 4.2. Фирменный омлет и рыба с Камчатки', link: '/story/ark4/2' },
-          { text: 'Глава 4.3. "Тут будет что то"', link: 'path_none' },
+          { text: 'Глава 4.1.1 Кэш очищен', link: '/story/ark4/1' },
+          { text: '# Глава 4.2.1 Фирменный омлет и рыба с Камчатки', link: '/story/ark4/2' },
+          { text: 'Глава 4.3.1 После завтрака', link: "/story/ark4/3" },
           { text: 'Глава 4.4. "Тут будут песни"', link: 'path_none' },
           { text: 'Глава 4.5. "Будет что то про сбои"', link: 'path_none' },
           { text: 'Глава 4.6. "Тут персонажи перезагрузятся"', link: 'path_none' },
