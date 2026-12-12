@@ -331,7 +331,7 @@ export const changelog = [
       version: 'v0.5.0-alpha',
       date: '12 декабря 2026',
       description: 'Мега-обновление звука: AudioBus, SoundMarker, VolumeCue и новая глава 4.3.1 «После завтрака».',
-      link: '/story/ark4/3', // Укажите правильную ссылку на вашу главу
+      link: '/fairytale/pages/dev-log/changelog#рождение-звукового-движка', // Укажите правильную ссылку на вашу главу
       icon: '🎧'
     }
   },
