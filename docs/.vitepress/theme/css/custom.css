@@ -1,0 +1,391 @@
+/* ============================================
+   ТИПОГРАФИКА — Шрифты
+   ============================================ */
+
+/* Рукописный шрифт для заголовков (Caveat) */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&display=swap');
+
+/* Основной шрифт (Inter для UI и Merriweather для чтения) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap');
+
+/* Моноширинный шрифт для кода (JetBrains Mono) */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+
+
+
+
+/* ============================================
+   ДИЗАЙН "АТЛАНТИДА" — Цветовая палитра
+   ============================================ */
+:root {
+  /* --- Светлая тема (Теплый снег) --- */
+  --vp-c-bg: #f4f7f9;            /* Основной фон: белый с голубым оттенком (как снег) */
+  --vp-c-bg-soft: #e8eef2;       /* Фон для блоков (чуть темнее) */
+  --vp-c-bg-alt: #dce5eb;        /* Альтернативный фон */
+  
+  --vp-c-text-1: #1a2b3c;        /* Основной текст: темно-синий, почти черный */
+  --vp-c-text-2: #4a5c6a;        /* Второстепенный текст (серо-голубой) */
+  
+  /* Акцентные цвета (Бирюзовый лед) */
+  --vp-c-brand-1: #00a8cc;       /* Основной акцент: бирюзовый */
+  --vp-c-brand-2: #0096b8;       /* Темнее (для ховера) */
+  --vp-c-brand-3: #0084a3;       /* Еще темнее */
+  --vp-c-brand-soft: rgba(0, 168, 204, 0.1); /* Мягкий фон для акцентов */
+
+  /* Цвета для блоков кода и подсказок */
+  --vp-custom-block-tip-border: #00a8cc;
+  --vp-custom-block-tip-text: #1a2b3c;
+  --vp-custom-block-tip-bg: rgba(0, 168, 204, 0.1);
+    /* Основной шрифт для интерфейса (меню, кнопки) */
+  --vp-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Шрифт для кода и логов */
+  --vp-font-family-mono: 'JetBrains Mono', monospace;
+}
+
+.dark {
+  /* --- Темная тема (Глубокий Север) --- */
+  --vp-c-bg: #0a1128;            /* Глубокий темно-синий фон */
+  --vp-c-bg-soft: #121c38;       /* Фон для блоков (чуть светлее) */
+  --vp-c-bg-alt: #1a264a;        /* Альтернативный фон */
+  
+  --vp-c-text-1: #e2e8f0;        /* Основной текст: льдисто-голубой */
+  --vp-c-text-2: #94a3b8;        /* Второстепенный текст: серо-голубой */
+  
+  /* Акцентные цвета (Полярное сияние / Неон) */
+  --vp-c-brand-1: #00e5ff;       /* Яркий бирюзовый (как неон) */
+  --vp-c-brand-2: #00c4db;       /* Темнее для ховера */
+  --vp-c-brand-3: #00a8cc;       /* Еще темнее */
+  --vp-c-brand-soft: rgba(0, 229, 255, 0.15); /* Мягкий фон для акцентов */
+
+  /* Цвета для блоков кода и подсказок */
+  --vp-custom-block-tip-border: #00e5ff;
+  --vp-custom-block-tip-text: #e2e8f0;
+  --vp-custom-block-tip-bg: rgba(0, 229, 255, 0.1);
+}
+
+/* ============================================
+   ДОПОЛНИТЕЛЬНЫЕ ЭЛЕМЕНТЫ ДИЗАЙНА
+   ============================================ */
+
+/* Красивое выделение текста (как будто маркером) */
+::selection {
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+}
+
+/* Тонкий фон для скроллбара */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--vp-c-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--vp-c-brand-2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vp-c-brand-1);
+}
+
+
+/* Главные заголовки (h1) на страницах глав */
+.vp-doc h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 3.5rem; /* Делаем крупнее */
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--vp-c-brand-1);
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+
+/* Заголовки разделов (h2) */
+.vp-doc h2 {
+  font-family: 'Caveat', cursive;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  border-top: none; /* Убираем стандартную линию */
+  padding-top: 1rem;
+  margin-top: 2rem;
+}
+
+/* Заголовки подразделов (h3) */
+.vp-doc h3 {
+  font-family: 'Caveat', cursive;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+}
+
+/* Заголовки в сайдбаре (меню) — чтобы они тоже выглядели уютно */
+.VPSidebarItem .text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+}
+
+/* ============================================
+   ОСНОВНОЙ ТЕКСТ (Merriweather)
+   ============================================ */
+
+.vp-doc p, 
+.vp-doc li,
+.vp-doc blockquote {
+  font-family: 'Merriweather', Georgia, serif;
+  font-size: 1.05rem;
+  line-height: 1.8; /* Больше воздуха для чтения */
+  color: var(--vp-c-text-1);
+}
+
+/* Выделение жирным */
+.vp-doc strong {
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+}
+
+/* ============================================
+   КОД (JetBrains Mono)
+   ============================================ */
+
+.vp-doc code,
+.vp-doc pre,
+.vp-doc kbd {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9em;
+}
+
+/* Неоновый цвет для инлайн-кода (в тексте) */
+.vp-doc :not(pre) > code {
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* Темный фон для блоков кода с легким свечением */
+.vp-doc div[class*='language-'] {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--vp-c-divider);
+}
+
+
+/* ============================================
+   ПАДАЮЩИЙ СНЕГ (Фон)
+   ============================================ */
+
+/* Создаем слой для снега на body */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Чтобы снег не мешал кликам */
+  z-index: -1; /* Снег на заднем плане */
+  
+  /* Рисуем снежинки через radial-gradient */
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.8) 1px, transparent 1px),
+    radial-gradient(circle at 30% 70%, rgba(255, 255, 255, 0.6) 1.5px, transparent 1.5px),
+    radial-gradient(circle at 50% 40%, rgba(255, 255, 255, 0.7) 1px, transparent 1px),
+    radial-gradient(circle at 70% 90%, rgba(255, 255, 255, 0.9) 2px, transparent 2px),
+    radial-gradient(circle at 90% 10%, rgba(255, 255, 255, 0.5) 1px, transparent 1px),
+    radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.7) 1.5px, transparent 1.5px),
+    radial-gradient(circle at 40% 30%, rgba(255, 255, 255, 0.8) 1px, transparent 1px),
+    radial-gradient(circle at 60% 60%, rgba(255, 255, 255, 0.6) 2px, transparent 2px);
+  background-size: 200px 200px; /* Размер повторяющегося узора */
+  
+  /* Анимация падения */
+  animation: snowFall 15s linear infinite;
+}
+
+/* В светлой теме снег темнее (чтобы быть видимым) */
+:root:not(.dark) body::before {
+  opacity: 0.2;
+  filter: invert(1); /* Инвертируем цвет снега */
+}
+
+.dark body::before {
+  opacity: 0.2; /* В темной теме снег ярче */
+}
+
+/* Анимация: снег медленно движется вниз и влево (имитация ветра) */
+@keyframes snowFall {
+  0% { background-position: 0 0; }
+  100% { background-position: 200px 200px; }
+}
+
+/* ============================================
+   МЯГКИЕ ТЕНИ И СКРУГЛЕНИЯ
+   ============================================ */
+
+/* Общие настройки для всех карточек и блоков */
+.vp-doc div[class*='language-'],
+.vp-doc .custom-block,
+.vp-doc .tip,
+.vp-doc .warning,
+.vp-doc .danger,
+.vp-doc .info,
+.vp-doc .details {
+  border-radius: 16px !important; /* Скругляем углы */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1) !important; /* Мягкая тень */
+  border: 1px solid var(--vp-c-divider) !important;
+  background: var(--vp-c-bg-soft) !important;
+}
+
+/* Тень при наведении (эффект парения) */
+.vp-doc div[class*='language-']:hover,
+.vp-doc .custom-block:hover {
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15) !important;
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Мягкие кнопки в интерфейсе (например, кнопка "Читать") */
+.VPButton.brand {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 229, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.VPButton.brand:hover {
+  box-shadow: 0 6px 20px rgba(0, 229, 255, 0.5);
+  transform: scale(1.02);
+}
+
+/* Мягкие карточки новостей (NewsCard) */
+.news-card {
+  border-radius: 16px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08) !important;
+  transition: all 0.3s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-4px) scale(1.01) !important;
+  box-shadow: 0 12px 24px rgba(0, 229, 255, 0.15) !important;
+}
+
+
+/* ============================================
+   HERO SECTION (Главная страница)
+   ============================================ */
+
+/* Затемнение фона за текстом (чтобы читалось) */
+.VPHero {
+  position: relative;
+  padding: 60px 20px !important;
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.VPHero {
+  background-image: 
+    linear-gradient(rgba(10, 17, 40, 0.7), rgba(10, 17, 40, 0.9)),
+    url('/fairytale/images/hero-bg.jpg') !important;
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Светлая тема: затемнение светлее */
+:root:not(.dark) .VPHero {
+  background-image: linear-gradient(
+    to bottom,
+    rgba(244, 247, 249, 0.8),
+    rgba(244, 247, 249, 0.95)
+  );
+}
+
+/* Стили для заголовка (Имя) */
+.VPHero .name {
+  font-family: 'Caveat', cursive;
+  font-size: 5rem !important; /* Огромный размер */
+  font-weight: 700;
+  color: var(--vp-c-brand-1) !important;
+  text-shadow: 
+    0 0 20px rgba(0, 229, 255, 0.5), /* Неоновое свечение */
+    0 0 40px rgba(0, 229, 255, 0.3);
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+/* Стили для подзаголовка (Text) */
+.VPHero .text {
+  font-family: 'Merriweather', serif;
+  font-size: 2rem !important;
+  color: var(--vp-c-text-1) !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Стили для tagline (описание) */
+.VPHero .tagline {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.2rem !important;
+  color: var(--vp-c-text-2) !important;
+  margin-top: 20px;
+  letter-spacing: 1px;
+}
+
+/* ============================================
+   КНОПКА "ВОЙТИ В АТЛАНТИДУ"
+   ============================================ */
+
+.VPHero .actions .VPButton.brand {
+  font-family: 'Caveat', cursive;
+  font-size: 1.8rem !important;
+  font-weight: 700;
+  padding: 16px 48px !important;
+  border-radius: 50px !important;
+  background: linear-gradient(135deg, var(--vp-c-brand-1), var(--vp-c-brand-2)) !important;
+  color: #0a1128 !important; /* Темный текст на ярком фоне */
+  box-shadow: 
+    0 0 20px rgba(0, 229, 255, 0.4),
+    0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Эффект блика при наведении */
+.VPHero .actions .VPButton.brand::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  transition: 0.5s;
+}
+
+.VPHero .actions .VPButton.brand:hover::before {
+  left: 100%;
+}
+
+/* Анимация при наведении */
+.VPHero .actions .VPButton.brand:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 
+    0 0 40px rgba(0, 229, 255, 0.8),
+    0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Пульсация кнопки, чтобы привлечь внимание */
+@keyframes pulseButton {
+  0% { box-shadow: 0 0 20px rgba(0, 229, 255, 0.4); }
+  50% { box-shadow: 0 0 40px rgba(0, 229, 255, 0.8); }
+  100% { box-shadow: 0 0 20px rgba(0, 229, 255, 0.4); }
+}
+
+.VPHero .actions .VPButton.brand {
+  animation: pulseButton 3s infinite;
+}

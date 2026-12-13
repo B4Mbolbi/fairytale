@@ -311,6 +311,11 @@ onUnmounted(() => {
         <strong>{{ title }}</strong>
         <small>{{ subtitle }}</small>
       </span>
+
+      <div class="sfx-visualizer">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
       <span class="sfx-state">{{ playing ? '⏸' : '▶' }}</span>
     </button>
   </div>
@@ -337,4 +342,38 @@ onUnmounted(() => {
 .sfx-text { flex: 1; display: flex; flex-direction: column; }
 .sfx-text small { opacity: 0.7; }
 .sfx-state { font-size: 1.1em; opacity: 0.8; }
+
+/* Визуализация для SFX (Звуки терминала) */
+.sfx-visualizer {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  margin-left: auto;
+  margin-right: 12px;
+  height: 16px;
+}
+
+.sfx-visualizer span {
+  width: 2px;
+  height: 4px;
+  background: #4ade80; /* Зеленый неон для терминала */
+  border-radius: 1px;
+}
+
+.ambient-card.is-on .sfx-visualizer span {
+  animation: sfxBounce 0.8s infinite alternate;
+}
+
+.ambient-card.is-on .sfx-visualizer span:nth-child(1) { animation-delay: 0s; }
+.ambient-card.is-on .sfx-visualizer span:nth-child(2) { animation-delay: 0.1s; }
+.ambient-card.is-on .sfx-visualizer span:nth-child(3) { animation-delay: 0.2s; }
+.ambient-card.is-on .sfx-visualizer span:nth-child(4) { animation-delay: 0.3s; }
+.ambient-card.is-on .sfx-visualizer span:nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes sfxBounce {
+  0% { transform: scaleY(0.5); opacity: 0.6; }
+  100% { transform: scaleY(1.5); opacity: 1; }
+}
+
+
 </style>

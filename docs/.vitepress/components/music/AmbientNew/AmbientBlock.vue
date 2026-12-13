@@ -332,6 +332,12 @@ onUnmounted(() => {
         <strong>{{ title }}</strong>
         <small>{{ subtitle }}</small>
       </span>
+
+      <!-- ВОТ ЭТА ЧАСТЬ: Эквалайзер -->
+      <div class="eq-visualizer">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
       <span class="ambient-state">{{ playing ? '⏸' : '▶' }}</span>
     </button>
   </div>
@@ -358,4 +364,59 @@ onUnmounted(() => {
 .ambient-text { flex: 1; display: flex; flex-direction: column; }
 .ambient-text small { opacity: 0.7; }
 .ambient-state { font-size: 1.1em; opacity: 0.8; }
+
+/* ============================================
+   ВИЗУАЛИЗАЦИЯ ЗВУКА (Эквалайзер Spotify)
+   ============================================ */
+
+/* Контейнер для эквалайзера */
+.eq-visualizer {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 20px;
+  margin-left: auto; /* Прижимаем вправо */
+  margin-right: 12px;
+}
+
+/* Полоски эквалайзера */
+.eq-visualizer span {
+  width: 3px;
+  background: var(--vp-c-brand-1);
+  border-radius: 3px;
+  box-shadow: 0 0 6px var(--vp-c-brand-soft);
+  /* Анимация по умолчанию (пауза) */
+  height: 4px; 
+  transition: height 0.3s ease;
+}
+
+/* Когда музыка играет (класс is-on на карточке) */
+.ambient-card.is-on .eq-visualizer span {
+  animation: eqBounce 1.2s ease-in-out infinite alternate;
+}
+
+/* Задержки для каждой полоски, чтобы они прыгали вразнобой */
+.ambient-card.is-on .eq-visualizer span:nth-child(1) { animation-delay: 0.1s; }
+.ambient-card.is-on .eq-visualizer span:nth-child(2) { animation-delay: 0.4s; }
+.ambient-card.is-on .eq-visualizer span:nth-child(3) { animation-delay: 0.2s; }
+.ambient-card.is-on .eq-visualizer span:nth-child(4) { animation-delay: 0.5s; }
+
+/* Анимация прыгающих полосок */
+@keyframes eqBounce {
+  0% { height: 4px; opacity: 0.7; }
+  100% { height: 100%; opacity: 1; }
+}
+
+/* Модификация для ручного блока (пунктирная рамка) */
+.ambient-card.is-manual {
+  border-style: dashed;
+  background: linear-gradient(135deg, var(--vp-c-bg-soft), transparent);
+}
+
+.ambient-card.is-manual:hover {
+  border-color: var(--vp-c-brand-1);
+  box-shadow: 0 4px 12px rgba(0, 229, 255, 0.1);
+}
+
+
 </style>

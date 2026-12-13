@@ -1,30 +1,35 @@
 import { defineConfig } from 'vitepress'
-import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
-
 
 export default defineConfig({
-
+  lang: 'ru-RU',
   title: "История Атлантиды",
   description: "История для Татьяны",
   base: '/fairytale/', 
+  
   themeConfig: {
     nav: [
-      { text: 'Главная', link: '/' },
-      { text: 'Начать читать', link: '/story/ark1/1' },
-      { text: 'За кулисами', link: '/pages/meta/behind-the-scenes' },
+      { text: '🏙 Главная', link: '/' },
+      { text: '🌟 Начать читать', link: '/story/ark1/1' },
+      { text: '👀 За кулисами', link: '/pages/meta/behind-the-scenes' },
       { 
-        text: 'Персонажи',
-        items:[
-          { text: 'Все герои', link: '/pages/persons/' }, // Ведет на наш хаб
-          { text: 'Татьяна', link: '/pages/persons/Tatyana' },
-          { text: 'Сергей', link: '/pages/persons/Sergei' }
+        text: '👭 Персонажи',
+        items: [
+          { text: '👭 Все герои', link: '/pages/persons/' },
+          { text: '🙍‍♀️ Татьяна', link: '/pages/persons/Tatyana' },
+          { text: '🧑‍💻 Сергей', link: '/pages/persons/Sergei' }
         ]
       },
-      { text: 'Словарь IT', link: '/pages/guide/glossaryit' },
-      { text: 'Словарь Татьяны', link: '/pages/guide/glossaryta' },
-      { text: 'Обновления', link: '/pages/dev-log/changelog' },
-       
+      { 
+        text: '📓 Словари',
+        items: [
+          { text: '📓 Все словари', link: '/pages/guide/' },
+          { text: '📓 Словарь IT', link: '/pages/guide/glossaryit' },
+          { text: '📓 Словарь Татьяны', link: '/pages/guide/glossaryta' }
+        ]
+      },
+      { text: '🔥Обновления', link: '/pages/dev-log/changelog' },
     ],
+    
     sidebar: [
       {
         text: 'Арка 1. Знакомство и Баг в картах',
@@ -38,7 +43,7 @@ export default defineConfig({
       },
       {
         text: 'Арка 2. Дорога на Север',
-        collapsed: true, // Будет свернута, пока читатель не кликнет
+        collapsed: true,
         items: [
           { text: 'Глава 2.1. Сборы системщика', link: '/story/ark2/1' },
           { text: 'Глава 2.2. Табло, пурга и «Рейс отменён»', link: '/story/ark2/2' },
@@ -64,28 +69,30 @@ export default defineConfig({
         text: 'Арка 4. Исследование краев Татьяны',
         collapsed: true,
         items: [
-          { text: 'Глава 4.1.1 Кэш очищен', link: '/story/ark4/1' },
-          { text: 'Глава 4.2.1 Фирменный омлет и рыба с Камчатки', link: '/story/ark4/2' },
-          { text: 'Глава 4.3.1 После завтрака', link: "/story/ark4/3" },
-          { text: 'Глава 4.4.1 "Тут будут песни"', link: 'path_none' },
-          { text: 'Глава 4.5.1 "Будет что то про сбои"', link: 'path_none' },
-          { text: 'Глава 4.6.1 "Тут персонажи перезагрузятся"', link: 'path_none' },
-          { text: 'Глава 4.7.1 "тут релакс"', link: 'path_none' },
-          { text: 'Глава 4.8.1 "Тут будет что то"', link: 'path_none' },
-          { text: 'Глава 4.9.1 "Тут будет что то"', link: 'path_none' },
-          { text: 'Глава 4.10. "Тут он старается"', link: 'path_none' },
-          { text: 'Глава 4.11. "Тут вообще бум"', link: 'path_none' },
-          { text: 'Глава 4.12. "И тут будет что то"', link: 'path_none' },
-          { text: 'Глава 4.13. "Конец чего то и начало"', link: 'path_none' }
+          { text: 'Глава 4.1. Кэш очищен', link: '/story/ark4/1' },
+          { text: 'Глава 4.2. Фирменный омлет и рыба', link: '/story/ark4/2' },
+          { text: 'Глава 4.3. После завтрака', link: '/story/ark4/3' },
+          { text: 'Глава 4.4. ****', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.5. **** ****', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.6. **** ****', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.7. **** **** ', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.8. **** **** ****', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.9. **** **** ****', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.10. ****', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.11. **** ****', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.12. **** ****', link: '/story/ark4/path_none' },
+          { text: 'Глава 4.13. **** ***** ***', link: '/story/ark4/path_none' }
         ]
       }
     ],
+    
     socialLinks: [
       { icon: 'github', link: 'https://github.com/b4mbolbi' },
       { icon: 'telegram', link: 'https://telegram.me/b4mbolbi' }
     ],
+    
     outline: {
-      level: [2, 3], // Показывать подзаголовки справа (On this page)
+      level: [2, 3],
       label: 'Содержание главы'
     },
     docFooter: {
@@ -94,7 +101,11 @@ export default defineConfig({
     },
     darkModeSwitchLabel: 'Тема',
     sidebarMenuLabel: 'Меню',
-    returnToTopLabel: 'Наверх'
-  },
-
+    returnToTopLabel: 'Наверх',
+    
+    // Настройки поиска (если захочешь добавить)
+    search: {
+      provider: 'local'
+    }
+  }
 })
