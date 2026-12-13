@@ -1,7 +1,7 @@
 <!-- theme/components/TextCue.vue -->
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from 'vue'
-import { ensureCtx, getBus, fetchBuffer, ramp, duck, unduck } from '../../theme/composables/ambientNew/audioBus.js'
+import { ensureCtx, getBus, fetchBuffer, ramp, duck, unduck } from '../../../theme/composables/ambientNew/audioBus.js'
 
 const props = defineProps({
   src:       { type: String, required: true },

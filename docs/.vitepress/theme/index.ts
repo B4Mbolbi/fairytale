@@ -17,7 +17,7 @@ import Easter from '../components/popups/Easter.vue'
 import Term from '../components/popups/Term.vue'
 import GlossaryList from '../components/glossary/GlossaryList.vue'
 
-import SoundMarker from '../components/markers/TextCue.vue'
+import SoundMarker from '../components/music/AmbientNew/TextCue.vue'
 
 // Аудио
 import AmbientBlock from '../components/music/AmbientNew/AmbientBlock.vue'
