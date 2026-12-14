@@ -19,8 +19,8 @@ export { default as Code } from './content/popup/Code.vue'
 export { default as Term } from './content/popup/Term.vue'
 
 // 4. AUDIO (Звуковая система)
-export { default as AmbientBlock } from './audio/AmbientNew/AmbientBlock.vue'
-export { default as SfxBlock } from './audio/AmbientNew/SfxBlock.vue'
-export { default as MusicCue } from './audio/AmbientNew/MusicCue.vue'
-export { default as VolumeCue } from './audio/AmbientNew/VolumeCue.vue'
-export { default as TextCue } from './audio/AmbientNew/TextCue.vue'
+export { default as AmbientBlock } from './audio/fone_audio/AmbientBlock.vue'
+export { default as SfxBlock } from './audio/fone_audio_first_plan/SfxBlock.vue'
+export { default as MusicCue } from './audio/fone_settings/MusicCue.vue'
+export { default as VolumeCue } from './audio/fone_settings/VolumeCue.vue'
+export { default as TextCue } from './audio/fone_marker/TextCue.vue'
