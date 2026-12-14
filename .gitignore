@@ -1,10 +1,10 @@
 node_modules
 docs/.vitepress/dist
 docs/.vitepress/cache
-trash/
-
+trash_dev_dock/
 docs/_backlog
 docs/story/ark4/
+docs/story/ark4/.obsidian
 !docs/story/ark4/1.md
 !docs/story/ark4/2.md
 !docs/story/ark4/3.md
