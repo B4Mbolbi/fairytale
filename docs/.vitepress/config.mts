@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 import { base,get_path_story_ark, get_path_glossary_person, get_path_changelog ,
 get_path_behind_the_scenes
-} from '../.vitepress/utils/paths.js'
+} from './theme/utils/paths.js'
 
 
 export default defineConfig({

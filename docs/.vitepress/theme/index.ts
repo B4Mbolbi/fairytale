@@ -1,5 +1,5 @@
 import DefaultTheme from 'vitepress/theme'
-import '../theme/css/custom.css' // <-- Добавь эту строку
+import './css/' // <-- Добавь эту строку
 
 import type { App } from 'vue'
 import { h } from 'vue'

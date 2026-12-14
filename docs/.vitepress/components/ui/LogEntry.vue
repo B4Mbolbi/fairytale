@@ -1,6 +1,6 @@
 <script setup>
 import { computed } from 'vue'
-import { changelog } from '../../../data/changelog.js'
+import { changelog } from '../../data/changelog.js'
 
 // Тот же слаг, что генерирует VitePress: строчными, пробелы -> дефисы,
 // скобки с содержимым выбрасываем («Система DevTag (Теги разработки)» -> «система-devtag»)
