@@ -1,13 +1,14 @@
-<!-- theme/components/VolumeCue.vue -->
+<!-- theme/components/ChannelVolume.vue -->
 <script setup>
 import { ref, onMounted, onBeforeUnmount } from 'vue'
-import { setChannelGain } from '../../../theme/composables/ambientNew/audioBus.js'
+import { setChannelGain } from './audioBus.js'
 
 const props = defineProps({
-  channel: { type: String, default: 'ambient' },
-  gain:    { type: Number, required: true },
-  fade:    { type: Number, default: 1.5 },   // сек
-  once:    { type: Boolean, default: true }
+  channel:   { type: String, default: 'ambient' },
+  gain:      { type: Number, required: true },
+  fade:      { type: Number, default: 1.5 },
+  once:      { type: Boolean, default: true },
+  threshold: { type: Number, default: 0.5 }
 })
 
 const el = ref(null)
@@ -21,7 +22,7 @@ onMounted(() => {
     fired.value = true
     setChannelGain(props.channel, props.gain, props.fade)
     if (props.once) { observer.disconnect(); observer = null }
-  }, { threshold: 0.5 })
+  }, { threshold: props.threshold })
   observer.observe(el.value)
 })
 
@@ -29,9 +30,9 @@ onBeforeUnmount(() => observer?.disconnect())
 </script>
 
 <template>
-  <span ref="el" class="volume-cue" aria-hidden="true"></span>
+  <span ref="el" class="channel-volume" aria-hidden="true"></span>
 </template>
 
 <style scoped>
-.volume-cue { display: inline; width: 0; height: 0; }
+.channel-volume { display: inline; width: 0; height: 0; }
 </style>

@@ -1,0 +1,67 @@
+{
+"Console System":{ 
+	"scope": "markdown",
+	"prefix": "c-system",
+	"body": ["<System>${1}</System>$0"],
+	"description": "Console System" 
+},
+"Console Info":{
+	"scope": "markdown",
+	"prefix": "c-info",
+	"body": ["<Info>${1}</Info>$0"],
+	"description": "Console Info" 
+},
+"Console Warning":{
+	"scope": "markdown",
+	"prefix": "c-warning",
+	"body": ["<Warning>${1}</Warning>$0"],
+	"description": "Console Warning" 
+},
+"Console Fatal":{
+	"scope": "markdown",
+	"prefix": "c-fatal",
+	"body": ["<Fatal>${1}</Fatal>$0"],
+	"description": "Console Fatal" 
+},
+"Console Error":   {
+	"scope": "markdown",
+	"prefix": "c-error",
+	"body": ["<Error>${1}</Error>$0"],
+	"description": "Console Error" 
+},
+"Console Alert":{
+	"scope": "markdown",
+	"prefix": "c-alert",
+	"body": ["<Alert>${1}</Alert>$0"],
+	"description": "Console Alert" 
+},
+"Console Debug":{
+	"scope": "markdown",
+	"prefix": "c-debug",
+	"body": ["<Debug>${1}</Debug>$0"],
+	"description": "Console Debug" 
+},
+"Console Success":{
+	"scope": "markdown",
+	"prefix": "c-success",
+	"body": ["<Success>${1}</Success>$0"],
+	"description": "Console Success" 
+},
+"Console Block": {
+	"scope": "markdown",
+    "prefix": "console",
+    "body": [
+		"<Console>",
+		"  <System>${1}</System>",
+		"  <Info>${2}</Info>",
+		"  <Warning>${3}</Warning>",
+		"  <Fatal>${4}</Fatal>",
+		"  <Error>${5}</Error>",
+		"  <Alert>${6}</Alert>",
+		"  <Debug>${7}</Debug>",
+		"  <Success>${8}</Success>",
+		"</Console>","$0"
+    ],
+    "description": "Полный блок Console со всеми вложенными тегами"
+}
+}

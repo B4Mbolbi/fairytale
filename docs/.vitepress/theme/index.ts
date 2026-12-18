@@ -8,13 +8,11 @@ import { h } from 'vue'
 import * as Components from '../components/index'
 
 
-
-
 export default {
   extends: DefaultTheme,
   enhanceApp({ app }: { app: App }) {
 
-    // Регистрируем компоненты для использования в Markdown
+    //Messages Console
     app.component('Warning', Components.Warning)
     app.component('Error', Components.Error)
     app.component('Fatal', Components.Fatal)
@@ -24,11 +22,23 @@ export default {
     app.component('System', Components.System)
     app.component('Success', Components.Success)
     app.component('Console', Components.Console)
-    // app.component('DevBlock', Components.DevBlock)
-    // app.component('DevTag', Components.DevTag)
-    // app.component('TimeLine',  Components.TimeLine)
-    // app.component("LogEntry",Components.LogEntry)
 
+    // Audio
+    app.component('ClickSfx', Components.ClickSfx)
+    app.component('ScrollSfx', Components.ScrollSfx)
+    app.component('ChannelVolume', Components.ChannelVolume)
+    app.component('AudioZone', Components.AudioZone)
+
+
+    app.component('DevBlock', Components.UpdaterHeader)
+    app.component('DevTag', Components.DevTag)
+    app.component("LogEntry",Components.LogEntry)
+    app.component("DevCard",Components.DevCard)
+
+    app.component('Easter', Components.Easter)
+    app.component('Code', Components.Code)
+    app.component('Term', Components.Term)
+    app.component('Timeline', Components.Timeline)
     // app.component('EasterEgg', Components.Easter)
     // app.component('Code', Components.Code)
     // app.component('Easter', Components.Easter)

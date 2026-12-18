@@ -1,0 +1,11 @@
+{
+    "markdown.validate.enabled": true
+    "[markdown]": {
+        "editor.quickSuggestions": {
+        "other": true,
+        "comments": true,
+        "strings": true
+    },
+    "editor.snippetSuggestions": "top"
+    }
+}

@@ -38,20 +38,72 @@ const renderedText = computed(() =>
 </script>
 
 <style scoped>
+/* ============================================
+   КНОПКА-ПАСХАЛКА (Интерактивная пилюля)
+   ============================================ */
 .easter-egg-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  margin: 0 6px;
+  padding: 2px 6px;
+  border-radius: 999px;
   cursor: pointer;
-  display: inline-block;
-  margin: 0 4px;
-  font-size: 1.1em;
-  transition: transform 0.2s, filter 0.2s;
   user-select: none;
-}
-.easter-egg-wrapper:hover {
-  transform: scale(1.2);
-  filter: drop-shadow(0 0 8px var(--vp-c-brand-1));
+  
+  /* Стеклянная подложка, заметная на тёмном фоне */
+  background: color-mix(in srgb, var(--vp-c-brand-1) 18%, var(--vp-c-bg-soft));
+  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 50%, transparent);
+  box-shadow: 
+    0 2px 6px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15); /* Блик сверху */
+  
+  transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
 }
 
-/* Стили для модального окна в виде консоли */
+/* Эмодзи внутри */
+.egg-emoji {
+  font-size: 1.05em;
+  line-height: 1;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+/* Эффект при наведении */
+.easter-egg-wrapper:hover {
+  background: color-mix(in srgb, var(--vp-c-brand-1) 28%, var(--vp-c-bg-soft));
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 
+    0 6px 16px color-mix(in srgb, var(--vp-c-brand-1) 35%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.easter-egg-wrapper:hover .egg-emoji {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+/* Эффект при клике (нажатии) */
+.easter-egg-wrapper:active {
+  transform: translateY(0) scale(0.95);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Пульсация, чтобы привлечь внимание, пока на неё не навели */
+@keyframes eggPulse {
+  0%, 100% { box-shadow: 0 2px 6px rgba(0,0,0,0.3), 0 0 0 0 color-mix(in srgb, var(--vp-c-brand-1) 50%, transparent); }
+  50% { box-shadow: 0 2px 6px rgba(0,0,0,0.3), 0 0 0 4px transparent; }
+}
+
+.easter-egg-wrapper:not(:hover) {
+  animation: eggPulse 2.5s infinite;
+}
+
+/* ============================================
+   МОДАЛЬНОЕ ОКНО (без изменений, только чуть мягче тень)
+   ============================================ */
 .modal-overlay {
   position: fixed;
   top: 0; left: 0; width: 100vw; height: 100vh;
@@ -64,7 +116,7 @@ const renderedText = computed(() =>
 }
 
 .modal-content {
-  background: #0d1117; /* Темный фон консоли */
+  background: #0d1117;
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;
   padding: 0;
@@ -84,7 +136,6 @@ const renderedText = computed(() =>
   border-bottom: 1px solid #30363d;
 }
 
-/* Три точки как в macOS */
 .modal-header::before {
   content: '● ● ●';
   color: #30363d;
@@ -116,7 +167,6 @@ const renderedText = computed(() =>
   font-size: 0.95rem;
 }
 
-/* Мигающий курсор */
 .modal-body::after {
   content: '█';
   color: var(--vp-c-brand-1);
