@@ -39,17 +39,6 @@ export default {
     app.component('Code', Components.Code)
     app.component('Term', Components.Term)
     app.component('Timeline', Components.Timeline)
-    // app.component('EasterEgg', Components.Easter)
-    // app.component('Code', Components.Code)
-    // app.component('Easter', Components.Easter)
-    // app.component('Term', Components.Term)
-    // app.component('GlossaryList', Components.GlossaryList)
-    // app.component('TypewriterLogs', Components.TypewriterLogs)
-
-    // app.component('AmbientBlock', Components.AmbientBlock)
-    // app.component('SfxBlock', Components.SfxBlock)
-    // app.component('MusicCue', Components.MusicCue)
-    // app.component('VolumeCue', Components.VolumeCue)
-    // app.component('SoundMarker', Components.TextCue) // Переименуем компонент для удобства использования в Markdown
+    app.component("ChristmasLights",Components.ChristmasLights)
   },
 }

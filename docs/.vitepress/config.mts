@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 import { base,get_path_story_ark, get_path_glossary_person, get_path_changelog ,
-get_path_behind_the_scenes
+get_path_behind_the_scenes,
+get_path_person
 } from './theme/utils/paths.js'
 
 
@@ -18,9 +19,9 @@ export default defineConfig({
       { 
         text: '👭 Персонажи',
         items: [
-          { text: '👭 Все герои', link: get_path_glossary_person() },
-          { text: '🙍‍♀️ Татьяна', link: get_path_glossary_person("Tatyana") },
-          { text: '🧑‍💻 Сергей', link: get_path_glossary_person("Sergei") }
+          { text: '👭 Все герои', link: get_path_person() },
+          { text: '🙍‍♀️ Татьяна', link: get_path_person("Tatyana") },
+          { text: '🧑‍💻 Сергей', link: get_path_person("Sergei") }
         ]
       },
       { 
@@ -31,7 +32,7 @@ export default defineConfig({
           { text: '📓 Словарь Татьяны', link: get_path_glossary_person("ta") }
         ]
       },
-      { text: '🔥Обновления', link: get_path_changelog() },
+      { text: '🔥Обновления', link: get_path_changelog()},
     ],
     
     sidebar: [
