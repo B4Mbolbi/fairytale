@@ -1,10 +1,12 @@
-<template>
-  <span class="log-alert">[Alert]<slot /></span>
-</template>
-<style scoped>
+<script setup>
+import LogLine from '../LogLine.vue'
+</script>
 
-.log-alert { color: #f0883e;font-family: 'JetBrains Mono', monospace; }
-</style>
+<template>
+  <LogLine level="alert">
+    <slot />
+  </LogLine>
+</template>
 
 <!-- .log-system { color: #8b949e; }
 .log-info { color: #79c0ff; }

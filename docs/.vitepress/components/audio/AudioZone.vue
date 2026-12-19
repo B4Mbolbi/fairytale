@@ -90,10 +90,15 @@ let lastBuffers = []
 
 const playing = computed(() => armed.value && active.value)
 
+
 const subtitle = computed(() => {
   if (failed.value) return 'файл звука не найден'
   if (loading.value) return 'загружаю звук…'
-  if (armed.value && active.value) return props.sounds[current.value]?.title
+  if (armed.value && active.value) {
+    return fallback.value
+      ? props.sounds[current.value]?.title
+      : props.sounds.map(s => s.title).join(' · ')
+  }
   if (armed.value) return 'звук включён — эта зона впереди'
   return isAmbient.value
     ? 'атмосфера · нажми, чтобы включить'
@@ -151,9 +156,16 @@ async function prepare() {
   }
 }
 
+
 function applyGains() {
   if (!prepared) return
-  layers.forEach((l, i) => ramp(l.gain, i === current.value ? gainOf(i) : 0, props.fade))
+  if (fallback.value) {
+    // старый режим «плейлиста»: звучит только текущий звук
+    layers.forEach((l, i) => ramp(l.gain, i === current.value ? gainOf(i) : 0, props.fade))
+  } else {
+    // режим «слоёв»: все звуки одновременно, каждый со своим gain
+    layers.forEach((l, i) => ramp(l.gain, gainOf(i), props.fade))
+  }
   ramp(blockGain, 1, 1)
 }
 
@@ -168,7 +180,7 @@ function setActive(v) {
 }
 
 function updateProgress() {
-  if (!prepared) return
+  if (!prepared || !fallback.value) return   // ← добавлен !fallback.value
   const zones = sortedZones(props.bus)
   const i = zones.indexOf(api)
   const spanEnd = i >= 0 && zones[i + 1]

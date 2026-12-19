@@ -1,10 +1,12 @@
-<!-- System.vue -->
+<script setup>
+import LogLine from '../LogLine.vue'
+</script>
+
 <template>
-  <span class="log-system">[System]<slot /></span>
+  <LogLine level="system">
+    <slot />
+  </LogLine>
 </template>
-<style scoped>
-.log-system { color: #8b949e; font-family: 'JetBrains Mono', monospace; } /* Серый */
-</style>
 
 <!-- .log-system { color: #8b949e; }
 .log-info { color: #79c0ff; }

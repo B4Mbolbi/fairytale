@@ -1,17 +1,12 @@
+<script setup>
+import LogLine from '../LogLine.vue'
+</script>
+
 <template>
-  <span class="log-line log-error">[Error] <slot /></span>
+  <LogLine level="error">
+    <slot />
+  </LogLine>
 </template>
-<style scoped>
-.log-line {
-  font-size: 0.9rem;
-  line-height: 1.5;
-  white-space: pre-wrap;
-}
-.log-error {
-  color: #ff7b72; /* Красный неон */
-  font-family: 'JetBrains Mono', monospace;
-}
-</style>
 
 <!-- .log-system { color: #8b949e; }
 .log-info { color: #79c0ff; }

@@ -1,9 +1,12 @@
+<script setup>
+import LogLine from '../LogLine.vue'
+</script>
+
 <template>
-  <span class="log-success">[Success]<slot /></span>
+  <LogLine level="success">
+    <slot />
+  </LogLine>
 </template>
-<style scoped>
-.log-success { color: #3fb950; font-weight: bold; font-family: 'JetBrains Mono', monospace;}
-</style>
 
 <!-- .log-system { color: #8b949e; }
 .log-info { color: #79c0ff; }
