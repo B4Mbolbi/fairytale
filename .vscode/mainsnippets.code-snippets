@@ -1,49 +1,49 @@
 {
 "Console System":{ 
 	"scope": "markdown",
-	"prefix": "c-system",
+	"prefix": "system",
 	"body": ["<System>${1}</System>$0"],
 	"description": "Console System" 
 },
 "Console Info":{
 	"scope": "markdown",
-	"prefix": "c-info",
+	"prefix": "info",
 	"body": ["<Info>${1}</Info>$0"],
 	"description": "Console Info" 
 },
 "Console Warning":{
 	"scope": "markdown",
-	"prefix": "c-warning",
+	"prefix": "warning",
 	"body": ["<Warning>${1}</Warning>$0"],
 	"description": "Console Warning" 
 },
 "Console Fatal":{
 	"scope": "markdown",
-	"prefix": "c-fatal",
+	"prefix": "fatal",
 	"body": ["<Fatal>${1}</Fatal>$0"],
 	"description": "Console Fatal" 
 },
 "Console Error":   {
 	"scope": "markdown",
-	"prefix": "c-error",
+	"prefix": "error",
 	"body": ["<Error>${1}</Error>$0"],
 	"description": "Console Error" 
 },
 "Console Alert":{
 	"scope": "markdown",
-	"prefix": "c-alert",
+	"prefix": "alert",
 	"body": ["<Alert>${1}</Alert>$0"],
 	"description": "Console Alert" 
 },
 "Console Debug":{
 	"scope": "markdown",
-	"prefix": "c-debug",
+	"prefix": "debug",
 	"body": ["<Debug>${1}</Debug>$0"],
 	"description": "Console Debug" 
 },
 "Console Success":{
 	"scope": "markdown",
-	"prefix": "c-success",
+	"prefix": "success",
 	"body": ["<Success>${1}</Success>$0"],
 	"description": "Console Success" 
 },
@@ -63,5 +63,45 @@
 		"</Console>","$0"
     ],
     "description": "Полный блок Console со всеми вложенными тегами"
-}
+},
+"Easter":{
+	"scope": "markdown",
+	"prefix": "easter",
+	"body": ["<Easter emoji="${1}" text=""/>$0"],
+	"description": "pop-up Easter" 
+},
+"Timeline":{
+	"scope": "markdown",
+	"prefix": "timeline",
+	"body": ["<Timeline time="${1}" day="${2}" location="${3}" />$0"],
+	"description": "Timeline" 
+},
+"Term":{
+	"scope": "markdown",
+	"prefix": "term",
+	"body": ["<Term section="${1}" term-id="${2}" label="${3}" />$0"],
+	"description": "Term" 
+},
+"AudioZone":{
+	"scope": "markdown",
+	"prefix": "ambient",
+	"body": ["<AudioZone icon=\"${1}\" :sounds="{ src: '/fairytale/music/${2}',   title: '${3}',   gain: ${4} }" />$0"],
+	"description": "AudioZone" 
+},
+"AudioZoneSfx":{
+	"scope": "markdown",
+	"prefix": "sfx",
+	"body": ["<AudioZone bus=\"${1}\" icon=\"${2}\" :sounds=${"{ src: '/fairytale/music/${3}',title: '${4}',gain: ${5} }"} />$0"],
+	"description": "Sfx AudioZone" 
+},
+
+
+// <AudioZone
+//   icon="🌨️"
+//   :sounds="[
+//     { src: '/fairytale/music/ark4/глава1/первое_утро.mp3',   title: 'Вайб утра',   gain: 0.02 },
+//   ]"
+// />
+
+
 }
